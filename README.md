@@ -104,13 +104,4 @@ to rebuild a server that speaks the same protocol.
 </td></tr>
 </table>
 
-## GitHub
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=0xVectra-Dev&show_icons=true&count_private=true&hide_border=true&bg_color=0d0a08&title_color=e8c98a&icon_color=c99a55&text_color=f3e7d3" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xVectra-Dev&layout=compact&hide_border=true&bg_color=0d0a08&title_color=e8c98a&text_color=f3e7d3" />
-
-</div>
-
 <div align="center"><sub>Build it. Break it. Understand it. Build it better.</sub></div>
