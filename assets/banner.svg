@@ -23,8 +23,8 @@
     </pattern>
     <clipPath id="title"><text x="600" y="150" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="84" font-weight="700" letter-spacing="18">V3CTRA</text></clipPath>
     <style>
-      .sub{font-family:Consolas,'SFMono-Regular',Menlo,monospace;font-size:17px;letter-spacing:4px;fill:#c99a55}
-      .tag{font-family:Segoe UI,Helvetica Neue,Arial,sans-serif;font-size:15px;letter-spacing:2px;fill:#f3e7d3;opacity:.72}
+      .sub{font-family:Consolas,'SFMono-Regular',Menlo,monospace;font-size:21px;letter-spacing:5px;fill:#c99a55}
+      .tag{font-family:Segoe UI,Helvetica Neue,Arial,sans-serif;font-size:19px;letter-spacing:1.5px;fill:#f3e7d3;opacity:.72}
       .dot{fill:#e8c98a}
       @keyframes breathe{0%,100%{opacity:.55}50%{opacity:1}}
       .halo{animation:breathe 6s ease-in-out infinite}

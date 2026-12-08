@@ -26,21 +26,21 @@ how a system behaves on the wire, in memory and on disk.
 <tr>
 <td width="50%" valign="top">
 
-**Reverse engineering**
+**Reverse engineering**<br/>
 Static analysis in IDA Pro and Ghidra, dynamic analysis with debuggers and Frida, recovery of
 protocols, file formats and client internals.
 
-**Cyber security**
+**Cyber security**<br/>
 Offensive and defensive work: application, network and binary security, threat modelling,
 hardening and secure design.
 
 </td>
 <td width="50%" valign="top">
 
-**Networking**
+**Networking**<br/>
 Packet capture and analysis, transport protocols, traffic decoding and replay.
 
-**Cryptography in practice**
+**Cryptography in practice**<br/>
 RSA key handling, key exchange, session-key derivation and the symmetric and stream ciphers used
 by real clients and servers.
 
@@ -49,7 +49,7 @@ by real clients and servers.
 <tr>
 <td colspan="2" valign="top">
 
-**Game client/server architecture**
+**Game client/server architecture**<br/>
 How clients and servers split authority, keep state in sync and protect their protocols, and how
 to rebuild a server that speaks the same protocol.
 
