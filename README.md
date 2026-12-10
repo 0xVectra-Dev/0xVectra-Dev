@@ -57,15 +57,6 @@ to rebuild a server that speaks the same protocol.
 </tr>
 </table>
 
-## Currently building
-
-> ### LUNO
-> A server-emulation project built from first principles: protocol reconstruction from captured
-> traffic, server-side game logic, a desktop launcher with its own cinematic intro, and a developer
-> community with automated build, commit and release feeds.
->
-> `Java` · `Rust` · `Tauri` · `MongoDB` · `Protobuf` · `Node.js` — *private, in active development*
-
 ## Toolbox
 
 <table>
